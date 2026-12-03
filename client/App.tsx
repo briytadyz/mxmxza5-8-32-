@@ -174,6 +174,7 @@ function RoleAwareProfilePage() {
 function RouteAwareFooter() {
   const { pathname } = useLocation();
   const guestFooterPaths = [
+    "/book",
     "/menu",
     "/travel",
     "/events",
